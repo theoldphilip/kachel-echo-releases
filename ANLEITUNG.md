@@ -1,0 +1,127 @@
+# Anleitung: Echo Show 5 mit Kachel OS
+
+Für den Echo Show 5 (1. Generation) ab Version 0.1.0-b4, zusammen mit dem Kachel Manager ab 1.0.9 in Home Assistant.
+Alle Beispiele sind erfunden.
+
+**Inhalt:** [Bedienen](#bedienen) · [Sprechen](#sprechen) · [Timer und Zähneputzen](#timer-und-zähneputzen) · [Morgens](#morgens) ·
+[Lüften](#lüften-nach-dem-duschen) · [Nachts](#nachts) · [Wetter](#wetter) · [Einrichten](#einrichten-im-kachel-manager) ·
+[Updates](#updates) · [Wenn etwas nicht klappt](#wenn-etwas-nicht-klappt)
+
+## Bedienen
+
+| Du machst | Das passiert |
+|---|---|
+| Kachel antippen | schaltet das Gerät oder öffnet seine Karte |
+| Lampe gedrückt halten | Karte mit Regler für die Helligkeit, je nach Lampe auch Weißton und Farbe |
+| Nach links oder rechts wischen | nächste oder vorige Seite |
+| Zahnrad oben rechts | Einstellungen |
+| Tasten oben am Gerät | lauter, leiser, Mikrofon aus und an |
+
+Leuchtet das rote Licht, sind die Mikrofone in der Hardware getrennt. Einschalten geht nur mit der Taste am Gerät, nicht aus der Ferne.
+
+## Sprechen
+
+1. Weckwort sagen, zum Beispiel „Okay Nabu“.
+2. Den Ton abwarten.
+3. Frei fragen: „Stell einen Timer auf 5 Minuten“, „Licht aus“, „Wie wird das Wetter morgen?“
+
+Ein zweites Weckwort wählst du unter **Einstellungen → Sprachassistent → Weckwort 2**. Beide Wörter funktionieren dann gleichzeitig.
+Was der Assistent versteht und schaltet, bestimmt dein Home Assistant.
+
+## Timer und Zähneputzen
+
+**Timer** stellst du per Sprache, auch mehrere und mit Namen. Ein laufender Timer steht oben in der Kopfzeile. Ein Tipp darauf zeigt alle
+Timer mit „Stopp“.
+
+**Zähne putzen:** Tippe auf die Kachel, die du dafür angelegt hast. Der Ring läuft 3 Minuten (oder 2) und zeigt, wo du gerade putzt:
+
+1. oben rechts
+2. oben links
+3. unten links
+4. unten rechts
+
+Bei jedem Wechsel kommt ein leiser Ton, am Ende „Fertig!“. „Abbrechen“ beendet den Timer. Nachts läuft er gedimmt und ohne Töne.
+
+## Morgens
+
+**Morgenübersicht.** Kommst du morgens in den Raum, erscheint sie von selbst: Uhrzeit, Wetter, der nächste Termin mit Abfahrtszeit und Hinweise.
+Sie kommt einmal am Tag für jede erkannte Person. Nach 3 Minuten geht sie weg, ein Tipp schließt sie sofort. Es gibt keinen Ton.
+Ist nicht klar, wer da ist, stehen die Termine von allen darauf.
+
+**Gleich losfahren.** Hat ein Termin einen Ort, rechnet der Kachel Manager die Abfahrt aus:
+
+| Wann | Was du siehst |
+|---|---|
+| ab 30 Minuten vorher | kleine blaue Anzeige in der Kopfzeile |
+| ab 10 Minuten vorher | breiter oranger Balken, dazu einmal ein Gong, wenn jemand da ist |
+| ab der Abfahrtszeit | roter Balken „Jetzt los!“ |
+| 15 Minuten danach | weg |
+
+Ein Tipp auf die Anzeige oder den Balken zeigt Termin, Ort, Abfahrt und Fahrzeit.
+
+**Hinweise** in der Übersicht: Regen, Müllabfuhr heute und morgen, Geburtstage, offene Fenster bei Kälte, Unwetter, Ladestand des Autos.
+Offene Fenster und schwere Unwetter erscheinen auch sonst als Zeile über den Kacheln. Ein Tipp entfernt sie.
+
+**Musik am Morgen.** Dein Sender startet leise und wird langsam lauter. „Stopp“ in der Übersicht oder am Player beendet ihn für den Tag.
+Er endet auch, wenn eine Weile niemand da ist.
+
+## Lüften nach dem Duschen
+
+Ist die Luft deutlich feuchter als sonst, erscheint „Das Bad ist feucht“:
+
+- **Stoßlüften** startet die Lüftung. Die Karte zeigt dann die Restzeit, **Ausblenden** schließt sie, die Lüftung läuft weiter.
+- **Nicht jetzt** schließt die Karte, bis es das nächste Mal feucht wird.
+
+Was normal ist, lernt der Kachel Manager selbst aus dem letzten Tag. In der ersten halben Stunde nach dem Einschalten kommt deshalb noch nichts.
+
+## Nachts
+
+In den Nachtstunden bleibt der Bildschirm dunkel.
+
+- Kommt jemand herein, erscheint 2 Minuten lang eine schwache rote Uhr.
+- Ein Tipp zeigt die Kacheln stark gedimmt, 30 Sekunden nach der letzten Berührung wird es wieder dunkel.
+- Übersicht, Balken, Hinweise, Gong und Musik schweigen, Antworten sind leiser.
+- **Wecker und eigene Timer klingeln immer.**
+
+**Sehr früh los:** Auf Wunsch zeigt der Bildschirm Übersicht und Abfahrt auch in den Nachtstunden, wenn ein früher Beginn im Kalender steht. Ton gibt es
+dabei nicht. Der Schalter steht im Kachel Manager bei der Morgenübersicht.
+
+Die Nachtstunden stellst du unter **Einstellungen → Bildschirm** ein.
+
+## Wetter
+
+Ein Tipp auf die Wetterkachel öffnet die Wetterseite. Links steht das Wetter jetzt, rechts wählst du „Täglich“ (fünf Tage) oder „Stündlich“
+(die nächsten acht Stunden).
+
+## Einrichten im Kachel Manager
+
+Alles unter „Morgens“, „Lüften“ und „Nachts“ ist ab Werk aus. Du findest es im Kachel Manager beim Gerät unter
+**Funktionen → Morgen und Raum**. Jede Funktion hat ihren eigenen Schalter.
+
+1. **Wer ist im Raum.** Lege je Person einen Namen an und wähle ihre Uhr oder ihr Handy: einen Sensor, der den Raum meldet, zum Beispiel aus
+   der Integration Bermuda. Trage ein, wie die Uhr den Raum nennt. „Zählt erst nach“ verhindert, dass Vorbeigehen zählt.
+   Statt der Uhr gehen auch ein Bewegungsmelder oder das Licht. Beide wissen aber nicht, wer da ist.
+2. **Termine.** Wähle die Kalender. Ein Termin gehört zu der Person, deren Name darin steht, zum Beispiel „Anna Sport“. Weitere Wörter kannst
+   du ergänzen. Ein Termin ohne Namen gilt für alle.
+3. **Dienste.** Für ganztägige Einträge gibst du das Wort im Kalender, Abfahrt und Beginn selbst an.
+4. **Lüften.** Wähle den Feuchte-Sensor und womit die Lüftung startet. Von selbst startet sie nur, wenn du das eigens einschaltest.
+5. **Musik.** Trage den Sender so ein, wie er in Music Assistant heißt, wähle den Lautsprecher und schalte das Radio je Person ein.
+6. **Zahnputz-Timer.** Lege die Taste „Zahnputz-Timer“ des Geräts auf eine Kachel. Für einen Sprachbefehl drückst du dieselbe Taste in einer
+   Automation von Home Assistant.
+
+## Updates
+
+Neue Versionen erscheinen in Home Assistant und im Kachel Manager. Das Gerät installiert nichts von selbst. Startet eine neue Version nicht
+sauber, kommt die vorige zurück.
+
+## Wenn etwas nicht klappt
+
+| Problem | Das hilft |
+|---|---|
+| Die Morgenübersicht kommt nicht | Meldet die Uhr den Raum genau so, wie er im Kachel Manager steht? Liegt die Uhrzeit im Zeitraum? Kam sie heute schon? |
+| „Gleich losfahren“ fehlt | Der Termin braucht einen Ort, und die Person muss zu Hause sein |
+| Termine stehen bei der falschen Person | Name oder Wörter der Person im Kachel Manager prüfen |
+| Die Feuchte-Karte kommt nicht | In der ersten halben Stunde normal. Sonst „Meldet ab so viel über normal“ kleiner stellen |
+| „Hat nicht geklappt. Nochmal?“ | Die Lüftung hat nicht reagiert. In Home Assistant prüfen, ob sie erreichbar ist |
+| Es hört nicht zu | Leuchtet das rote Licht, die Mikrofon-Taste oben drücken |
+| Nichts von alledem erscheint | Läuft der Kachel Manager? Ohne ihn blendet das Gerät diese Anzeigen nach gut 2 Minuten aus |
