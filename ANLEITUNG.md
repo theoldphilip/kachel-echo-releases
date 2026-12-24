@@ -70,6 +70,7 @@ Er endet auch, wenn eine Weile niemand da ist.
 Ist die Luft deutlich feuchter als sonst, erscheint „Das Bad ist feucht“:
 
 - **Stoßlüften** startet die Lüftung. Die Karte zeigt dann die Restzeit, **Ausblenden** schließt sie, die Lüftung läuft weiter.
+  Solange steht oben ein Lüfter mit den Minuten (ab Version 0.1.0-b5). Ein Tipp darauf holt die Karte zurück.
 - **Nicht jetzt** schließt die Karte, bis es das nächste Mal feucht wird.
 
 Was normal ist, lernt der Kachel Manager selbst aus dem letzten Tag. In der ersten halben Stunde nach dem Einschalten kommt deshalb noch nichts.
