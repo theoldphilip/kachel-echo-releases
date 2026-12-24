@@ -4,7 +4,7 @@ Für den Echo Show 5 (1. Generation) ab Version 0.1.0-b4, zusammen mit dem Kache
 Alle Beispiele sind erfunden.
 
 **Inhalt:** [Bedienen](#bedienen) · [Sprechen](#sprechen) · [Timer und Zähneputzen](#timer-und-zähneputzen) · [Morgens](#morgens) ·
-[Lüften](#lüften-nach-dem-duschen) · [Nachts](#nachts) · [Wetter](#wetter) · [Einrichten](#einrichten-im-kachel-manager) ·
+[Lüften](#lüften-nach-dem-duschen) · [Nachts](#nachts) · [Wetter](#wetter) · [Bildschirmschoner](#bildschirmschoner) · [Einrichten](#einrichten-im-kachel-manager) ·
 [Updates](#updates) · [Wenn etwas nicht klappt](#wenn-etwas-nicht-klappt)
 
 ## Bedienen
@@ -93,6 +93,20 @@ Die Nachtstunden stellst du unter **Einstellungen → Bildschirm** ein.
 
 Ein Tipp auf die Wetterkachel öffnet die Wetterseite. Links steht das Wetter jetzt, rechts wählst du „Täglich“ (fünf Tage) oder „Stündlich“
 (die nächsten acht Stunden).
+
+## Bildschirmschoner
+
+Ab Version 0.1.0-b7 zeigt das Gerät große Karten, wenn eine Weile niemand tippt. Fotos brauchst du dafür nicht. Ab Werk ist er aus.
+
+1. **Einstellungen → Bildschirm → Bildschirmschoner** öffnen und **„Karten zeigen“** einschalten.
+2. Unter **„Beginnt nach“** wählen, wie lange vorher niemand getippt hat.
+3. Themen einzeln an- oder ausschalten: **Wetter**, **Nächster Termin**, **Laufende Timer**, **Fußball**.
+
+Die Karten wechseln alle 15 Sekunden, oben stehen immer Uhrzeit und Datum. Gibt es zu einem Thema gerade nichts, fällt seine Karte weg.
+Wischen blättert, ein Tipp holt die Kacheln zurück. In den Nachtstunden kommt der Bildschirmschoner nicht.
+
+Der Termin kommt aus den Kalendern, die im Kachel Manager (ab 1.0.11) unter „Morgen und Raum“ gewählt sind. Den Verein für Fußball wählst du
+dort unter **Funktionen → Extras → Fußball**.
 
 ## Einrichten im Kachel Manager
 
