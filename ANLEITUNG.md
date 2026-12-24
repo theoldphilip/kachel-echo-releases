@@ -40,7 +40,7 @@ Timer mit „Stopp“.
 3. unten links
 4. unten rechts
 
-Bei jedem Wechsel kommt ein leiser Ton, am Ende „Fertig!“. „Abbrechen“ beendet den Timer. Nachts läuft er gedimmt und ohne Töne.
+Bei jedem Wechsel kommt ein leiser Ton, am Ende „Fertig!“ mit einer deutlichen Tonfolge (ab Version 0.1.0-b6). „Abbrechen“ beendet den Timer. Nachts läuft er gedimmt und ohne Töne.
 
 ## Morgens
 
