@@ -69,6 +69,29 @@ Er endet auch, wenn eine Weile niemand da ist.
 **Musikseite.** Startet Musik, erscheint der Player groß. Nach 3 Minuten ohne Berührung wird er von selbst zur kleinen Leiste oben (ab 0.1.0-b9),
 die Musik spielt weiter. Ein Tipp auf die Leiste öffnet ihn wieder. Die Zeit stellst du am Echo unter **Einstellungen → Ton → Musikseite minimieren** ein.
 
+## Radio
+
+Ab Version 0.1.0-b10 kann das Gerät eine eigene Radio-Seite haben. Sie ist die zweite Seite: Auf der Startseite einmal nach links wischen.
+
+- **Sender starten:** antippen. Der laufende Sender ist türkis.
+- **Stopp und Start:** die große runde Taste.
+- **Lautstärke:** − und + oder auf dem Balken tippen und ziehen.
+- **Aus nach …:** Jeder Tipp geht weiter: 15, 30, 60 Minuten, nie.
+
+Es gibt drei Ansichten:
+
+| Ansicht | So geht es |
+|---|---|
+| **Senderwand** | Jeder Sender ist eine große Taste |
+| **Skala** | Auf der Skala wischen oder ‹ und › tippen. Der Sender unter dem roten Strich startet. Die ersten vier Sender haben feste Tasten |
+| **Liste und Player** | Links die Liste nach oben und unten schieben, rechts steht groß, was läuft |
+
+Umschalten kannst du am Gerät unter **Einstellungen → Seiten → Radio-Seite** oder im Kachel Manager. Auf der Skala und dem Lautstärkebalken
+blättert Wischen nicht, daneben schon. Verlässt du die Seite, spielt das Radio in der kleinen Leiste oben weiter.
+
+**Einrichten:** im Kachel Manager (ab 1.0.14) beim Gerät unter **Funktionen → Radio-Seite**: einschalten, Lautsprecher wählen, Sender suchen und
+hinzufügen, speichern. Bis zu zwölf Sender passen darauf.
+
 ## Lüften nach dem Duschen
 
 Ist die Luft deutlich feuchter als sonst, erscheint „Das Bad ist feucht“:
