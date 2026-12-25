@@ -71,7 +71,7 @@ die Musik spielt weiter. Ein Tipp auf die Leiste öffnet ihn wieder. Die Zeit st
 
 ## Radio
 
-Ab Version 0.1.0-b10 kann das Gerät eine eigene Radio-Seite haben. Sie ist die zweite Seite: Auf der Startseite einmal nach links wischen.
+Ab Version 0.1.1-b1 kann das Gerät eine eigene Radio-Seite haben. Sie ist die zweite Seite: Auf der Startseite einmal nach links wischen.
 
 - **Sender starten:** antippen. Der laufende Sender ist türkis.
 - **Stopp und Start:** die große runde Taste.
