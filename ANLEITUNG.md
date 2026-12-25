@@ -47,6 +47,7 @@ Bei jedem Wechsel kommt ein leiser Ton, am Ende „Fertig!“ mit einer deutlich
 **Morgenübersicht.** Kommst du morgens in den Raum, erscheint sie von selbst: Uhrzeit, Wetter, der nächste Termin mit Abfahrtszeit und Hinweise.
 Sie kommt einmal am Tag für jede erkannte Person. Nach 3 Minuten geht sie weg, ein Tipp schließt sie sofort. Es gibt keinen Ton.
 Ist nicht klar, wer da ist, stehen die Termine von allen darauf.
+Wer an der Uhr erkannt wird, wird mit Namen begrüßt (ab 0.1.0-b9 und Kachel Manager 1.0.13, dort abschaltbar).
 
 **Gleich losfahren.** Hat ein Termin einen Ort, rechnet der Kachel Manager die Abfahrt aus:
 
@@ -64,6 +65,9 @@ Offene Fenster und schwere Unwetter erscheinen auch sonst als Zeile über den Ka
 
 **Musik am Morgen.** Dein Sender startet leise und wird langsam lauter. „Stopp“ in der Übersicht oder am Player beendet ihn für den Tag.
 Er endet auch, wenn eine Weile niemand da ist.
+
+**Musikseite.** Startet Musik, erscheint der Player groß. Nach 3 Minuten ohne Berührung wird er von selbst zur kleinen Leiste oben (ab 0.1.0-b9),
+die Musik spielt weiter. Ein Tipp auf die Leiste öffnet ihn wieder. Die Zeit stellst du am Echo unter **Einstellungen → Ton → Musikseite minimieren** ein.
 
 ## Lüften nach dem Duschen
 
