@@ -84,6 +84,10 @@ In den Nachtstunden bleibt der Bildschirm dunkel.
 - Übersicht, Balken, Hinweise, Gong und Musik schweigen, Antworten sind leiser.
 - **Wecker und eigene Timer klingeln immer.**
 
+**Lieber gleich alles sehen:** Ab Version 0.1.0-b8 (Kachel Manager ab 1.0.12) stellst du bei „Nachts Ruhe“ den Punkt „Wenn jemand kommt“ auf
+**„Kacheln, normal hell“**. Dann gehen beim Hereinkommen und bei einem Tipp die Kacheln in normaler Helligkeit an. 2 Minuten nach der letzten
+Berührung wird es wieder dunkel, die Zeit ist einstellbar. Still bleibt es trotzdem.
+
 **Sehr früh los:** Auf Wunsch zeigt der Bildschirm Übersicht und Abfahrt auch in den Nachtstunden, wenn ein früher Beginn im Kalender steht. Ton gibt es
 dabei nicht. Der Schalter steht im Kachel Manager bei der Morgenübersicht.
 
@@ -139,4 +143,6 @@ sauber, kommt die vorige zurück.
 | Die Feuchte-Karte kommt nicht | In der ersten halben Stunde normal. Sonst „Meldet ab so viel über normal“ kleiner stellen |
 | „Hat nicht geklappt. Nochmal?“ | Die Lüftung hat nicht reagiert. In Home Assistant prüfen, ob sie erreichbar ist |
 | Es hört nicht zu | Leuchtet das rote Licht, die Mikrofon-Taste oben drücken |
+| Es überhört das Weckwort oft | Ab Version 0.1.0-b8 ist die Erkennung deutlich besser. Sonst in Home Assistant die Schwelle des Weckworts etwas senken |
+| Es springt ungefragt an | In Home Assistant die Schwelle des Weckworts höher stellen, zum Beispiel auf 0,85 |
 | Nichts von alledem erscheint | Läuft der Kachel Manager? Ohne ihn blendet das Gerät diese Anzeigen nach gut 2 Minuten aus |
