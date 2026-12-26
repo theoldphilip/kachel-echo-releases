@@ -99,6 +99,8 @@ Ist die Luft deutlich feuchter als sonst, erscheint „Das Bad ist feucht“:
 - **Stoßlüften** startet die Lüftung. Die Karte zeigt dann die Restzeit, **Ausblenden** schließt sie, die Lüftung läuft weiter.
   Solange steht oben ein Lüfter mit den Minuten (ab Version 0.1.0-b5). Ein Tipp darauf holt die Karte zurück.
 - **Nicht jetzt** schließt die Karte, bis es das nächste Mal feucht wird.
+- **Von selbst lüften:** Auf Wunsch startet die Lüftung ohne Tippen, nur nicht in den Nachtstunden. Der Schalter steht am Gerät unter
+  **Einstellungen → Automatik** (ab Version 0.1.1-b2) und im Kachel Manager.
 
 Was normal ist, lernt der Kachel Manager selbst aus dem letzten Tag. In der ersten halben Stunde nach dem Einschalten kommt deshalb noch nichts.
 
@@ -143,6 +145,9 @@ dort unter **Funktionen → Extras → Fußball**.
 
 Alles unter „Morgens“, „Lüften“ und „Nachts“ ist ab Werk aus. Du findest es im Kachel Manager beim Gerät unter
 **Funktionen → Morgen und Raum**. Jede Funktion hat ihren eigenen Schalter.
+
+Ist eine Funktion eingerichtet, schaltest du sie auch am Gerät (ab Version 0.1.1-b2, Kachel Manager ab 1.0.17): **Einstellungen → Automatik** für Lüften,
+Morgens, Zähneputzen und Musik am Morgen, **Einstellungen → Bildschirm** für „Nachts Ruhe“. Es sind an beiden Orten dieselben Einstellungen.
 
 1. **Wer ist im Raum.** Lege je Person einen Namen an und wähle ihre Uhr oder ihr Handy: einen Sensor, der den Raum meldet, zum Beispiel aus
    der Integration Bermuda. Trage ein, wie die Uhr den Raum nennt. „Zählt erst nach“ verhindert, dass Vorbeigehen zählt.
