@@ -136,7 +136,14 @@ Ab Version 0.1.0-b7 zeigt das Gerät große Karten, wenn eine Weile niemand tipp
 3. Themen einzeln an- oder ausschalten: **Wetter**, **Nächster Termin**, **Laufende Timer**, **Fußball**.
 
 Die Karten wechseln alle 15 Sekunden, oben stehen immer Uhrzeit und Datum. Gibt es zu einem Thema gerade nichts, fällt seine Karte weg.
+**Photovoltaik und Elektroauto** (ab Version 0.1.1-b3, Kachel Manager ab 1.0.19): Wähle im Kachel Manager unter **Funktionen →
+Energie und Auto** die Sensoren, dann kommen die beiden Karten von selbst dazu. Am Gerät schaltest du sie einzeln aus.
+
 Wischen blättert, ein Tipp holt die Kacheln zurück. In den Nachtstunden kommt der Bildschirmschoner nicht.
+
+## Hell und dunkel
+**Einstellungen → Bildschirm → Tag- und Nachtmodus:** hell, dunkel oder (ab Version 0.1.1-b3) **Automatisch**. Dann richtet sich
+der Bildschirm nach dem Licht im Raum und wechselt, wenn es etwa eine Minute lang hell oder dunkel ist.
 
 Der Termin kommt aus den Kalendern, die im Kachel Manager (ab 1.0.11) unter „Morgen und Raum“ gewählt sind. Den Verein für Fußball wählst du
 dort unter **Funktionen → Extras → Fußball**.
