@@ -138,6 +138,9 @@ Ab Version 0.1.0-b7 zeigt das Gerät große Karten, wenn eine Weile niemand tipp
 Die Karten wechseln alle 15 Sekunden, oben stehen immer Uhrzeit und Datum. Gibt es zu einem Thema gerade nichts, fällt seine Karte weg.
 **Photovoltaik und Elektroauto** (ab Version 0.1.1-b3, Kachel Manager ab 1.0.19): Wähle im Kachel Manager unter **Funktionen →
 Energie und Auto** die Sensoren, dann kommen die beiden Karten von selbst dazu. Am Gerät schaltest du sie einzeln aus.
+**Nachrichten** (ab Version 0.1.1-b4, Kachel Manager ab 1.0.20): Schlagzeilen der Tagesschau aus Inland, Ausland und Wirtschaft, mit Bild.
+Ab Werk aus; einschalten unter **Bildschirmschoner → Nachrichten**. Ohne Bilder geht es auch: im Kachel Manager unter **Funktionen →
+Extras → Nachrichten** den Schalter **„Mit Bildern“** ausschalten. Die Bilder lädt das Gerät direkt bei der Tagesschau.
 
 Wischen blättert, ein Tipp holt die Kacheln zurück. In den Nachtstunden kommt der Bildschirmschoner nicht.
 
