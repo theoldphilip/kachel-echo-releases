@@ -26,6 +26,19 @@ Leuchtet das rote Licht, sind die Mikrofone in der Hardware getrennt. Einschalte
 3. Frei fragen: „Stell einen Timer auf 5 Minuten“, „Licht aus“, „Wie wird das Wetter morgen?“
 
 Ein zweites Weckwort wählst du unter **Einstellungen → Sprachassistent → Weckwort 2**. Beide Wörter funktionieren dann gleichzeitig.
+
+### Weckwort üben
+
+Ab Version 0.1.1-b6 prüft das Gerät, wie gut es euch hört, und stellt sich auf Wunsch darauf ein. Das dauert je Person etwa zwei Minuten.
+
+1. Musik ausschalten. **Einstellungen → Sprachassistent → Weckwort üben → Öffnen**.
+2. Oben das Weckwort wählen und bei **Stimme 1** auf **Üben** tippen.
+3. Das Wort 20-mal ganz normal sagen, mit kurzer Pause dazwischen. Jeder Strich ist eine Aufnahme. Am besten von den Stellen aus, an denen ihr es sonst auch sagt.
+4. Die zweite Person macht dasselbe bei **Stimme 2**.
+5. Schlägt das Gerät eine bessere Schwelle vor, mit **Übernehmen** einstellen. Es hört euch dann öfter, reagiert aber eher mal aus Versehen.
+
+**Was mit den Aufnahmen passiert:** Aufgenommen wird nur, wenn du auf „Üben“ tippst. Behalten werden nur die einzelnen Wörter, und nur
+auf dem Gerät. **Löschen** entfernt sie, für jede Stimme einzeln. Übt nur, wenn alle im Raum einverstanden sind.
 Was der Assistent versteht und schaltet, bestimmt dein Home Assistant.
 
 ## Timer und Zähneputzen
@@ -203,6 +216,6 @@ sauber, kommt die vorige zurück.
 | Die Feuchte-Karte kommt nicht | In der ersten halben Stunde normal. Sonst „Meldet ab so viel über normal“ kleiner stellen |
 | „Hat nicht geklappt. Nochmal?“ | Die Lüftung hat nicht reagiert. In Home Assistant prüfen, ob sie erreichbar ist |
 | Es hört nicht zu | Leuchtet das rote Licht, die Mikrofon-Taste oben drücken |
-| Es überhört das Weckwort oft | Ab Version 0.1.0-b8 ist die Erkennung deutlich besser. Sonst in Home Assistant die Schwelle des Weckworts etwas senken |
+| Es überhört das Weckwort oft | [Weckwort üben](#weckwort-üben) (ab Version 0.1.1-b6) und den Vorschlag übernehmen. Sonst in Home Assistant die Schwelle des Weckworts etwas senken |
 | Es springt ungefragt an | In Home Assistant die Schwelle des Weckworts höher stellen, zum Beispiel auf 0,85 |
 | Nichts von alledem erscheint | Läuft der Kachel Manager? Ohne ihn blendet das Gerät diese Anzeigen nach gut 2 Minuten aus |
