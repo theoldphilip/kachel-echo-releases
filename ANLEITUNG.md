@@ -34,11 +34,11 @@ Ab Version 0.1.1-b6 prüft das Gerät, wie gut es euch hört, und stellt sich au
 1. Musik ausschalten. **Einstellungen → Sprachassistent → Weckwort üben → Öffnen**.
 2. Oben das Weckwort wählen und bei **Stimme 1** auf **Üben** tippen.
 3. Das Wort 20-mal ganz normal sagen, mit kurzer Pause dazwischen. Jeder Strich ist eine Aufnahme. Am besten von den Stellen aus, an denen ihr es sonst auch sagt.
-4. Die zweite Person macht dasselbe bei **Stimme 2**.
+4. Die zweite und dritte Person machen dasselbe bei **Stimme 2** und **Stimme 3** (die dritte ab Version 0.1.1-b7). Wer allein oder zu zweit ist, lässt die übrigen leer.
 5. Schlägt das Gerät eine bessere Schwelle vor, mit **Übernehmen** einstellen. Es hört euch dann öfter, reagiert aber eher mal aus Versehen.
 
 **Was mit den Aufnahmen passiert:** Aufgenommen wird nur, wenn du auf „Üben“ tippst. Behalten werden nur die einzelnen Wörter, und nur
-auf dem Gerät. **Löschen** entfernt sie, für jede Stimme einzeln. Übt nur, wenn alle im Raum einverstanden sind.
+auf dem Gerät. Der **Papierkorb** entfernt sie nach einer Rückfrage, für jede Stimme einzeln. Übt nur, wenn alle im Raum einverstanden sind.
 Was der Assistent versteht und schaltet, bestimmt dein Home Assistant.
 
 ## Timer und Zähneputzen
