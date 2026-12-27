@@ -142,7 +142,25 @@ Energie und Auto** die Sensoren, dann kommen die beiden Karten von selbst dazu. 
 Ab Werk aus; einschalten unter **Bildschirmschoner → Nachrichten**. Ohne Bilder geht es auch: im Kachel Manager unter **Funktionen →
 Extras → Nachrichten** den Schalter **„Mit Bildern“** ausschalten. Die Bilder lädt das Gerät direkt bei der Tagesschau.
 
-Wischen blättert, ein Tipp holt die Kacheln zurück. In den Nachtstunden kommt der Bildschirmschoner nicht.
+Ab Version 0.1.1-b5 öffnet **ein Tipp auf die Schlagzeile** die Meldung zum Lesen. Mit **Vorige** und **Nächste** blätterst du, **Kacheln**
+bringt dich zurück. Wer das nicht möchte, schaltet **„Schlagzeile antippen“** aus.
+
+**Vier Karten für den Alltag** (ab Version 0.1.1-b5, Kachel Manager ab 1.0.21). Sie kommen nur, wenn es etwas zu sagen gibt:
+
+| Karte | Was sie zeigt | Wann |
+|---|---|---|
+| **Unwetter** | die Warnung und wie lange sie gilt | sofort und als erste Karte, solange sie gilt |
+| **Müll** | welche Tonne raus muss und was danach kommt | am Vorabend ab 17 Uhr, am Abholtag bis 10 Uhr |
+| **Noch offen** | Fenster, Türen, Garage und Schlösser, die noch offen sind, und seit wann | abends ab 20 Uhr |
+| **Auto am Morgen** | ob die Ladung für die Wege zu deinen heutigen Terminen reicht | morgens bis 12 Uhr |
+
+- **Einrichten:** meist nichts. Die Karten nehmen den Abfallkalender, die Warnungen und das Auto, die im Kachel Manager schon gewählt sind.
+  Uhrzeiten, Warnstufe und Reserve änderst du dort unter **Funktionen → Extras**.
+- **Ausschalten:** jede einzeln am Gerät unter **Bildschirmschoner**, oder im Kachel Manager.
+- **Eine Karte fehlt?** Dann gibt es gerade nichts zu melden, oder ihre Quelle ist nicht gewählt. Das Auto braucht Termine mit
+  eingetragenem Ort.
+
+Wischen blättert, ein Tipp auf die anderen Karten holt die Kacheln zurück. In den Nachtstunden kommt der Bildschirmschoner nicht.
 
 ## Hell und dunkel
 **Einstellungen → Bildschirm → Tag- und Nachtmodus:** hell, dunkel oder (ab Version 0.1.1-b3) **Automatisch**. Dann richtet sich
