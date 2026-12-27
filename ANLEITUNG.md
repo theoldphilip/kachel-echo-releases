@@ -41,6 +41,18 @@ Ab Version 0.1.1-b6 prüft das Gerät, wie gut es euch hört, und stellt sich au
 auf dem Gerät. Der **Papierkorb** entfernt sie nach einer Rückfrage, für jede Stimme einzeln. Übt nur, wenn alle im Raum einverstanden sind.
 Was der Assistent versteht und schaltet, bestimmt dein Home Assistant.
 
+### Aus dem Alltag lernen
+
+Ab Version 0.1.1-b8, ab Werk aus: **Einstellungen → Sprachassistent → Aus dem Alltag lernen**.
+
+Eingeschaltet hebt das Gerät jedes Mal 2,5 Sekunden Ton auf, wenn es ein Weckwort hört oder fast gehört hat. Mit diesen Schnipseln lässt
+sich ein eigenes Weckwort-Modell trainieren. Das passiert nicht von selbst, sondern auf einem Rechner bei dir zu Hause.
+
+- Die Schnipsel liegen nur auf dem Gerät, bis du sie selbst für ein Training abholst. Nach 30 Tagen löscht es sie.
+- **Ausschalten löscht alle Schnipsel sofort.**
+- Bei Anrufen und beim Gegensprechen hebt es nichts auf.
+- Sag allen im Haushalt Bescheid, bevor du es einschaltest. Auch Gäste können zu hören sein.
+
 ## Timer und Zähneputzen
 
 **Timer** stellst du per Sprache, auch mehrere und mit Namen. Ein laufender Timer steht oben in der Kopfzeile. Ein Tipp darauf zeigt alle
