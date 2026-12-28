@@ -231,6 +231,10 @@ Morgens, Zähneputzen und Musik am Morgen, **Einstellungen → Bildschirm** für
 Neue Versionen erscheinen in Home Assistant und im Kachel Manager. Das Gerät installiert nichts von selbst. Startet eine neue Version nicht
 sauber, kommt die vorige zurück.
 
+**Nach dem Update** (ab Version 0.1.1-b10) geht der Bildschirm von selbst an und zeigt die Startseite mit einer Karte, auf der die Änderungen stehen. Tippe auf
+**OK**, dann ist sie weg. Nachts bleibt der Bildschirm dunkel, die Karte wartet bis zum Tag. Ausschalten kannst du das unter
+**Einstellungen → Allgemein → Neues nach Updates zeigen**.
+
 ## Wenn etwas nicht klappt
 
 | Problem | Das hilft |
