@@ -117,6 +117,18 @@ blättert Wischen nicht, daneben schon. Verlässt du die Seite, spielt das Radio
 **Einrichten:** im Kachel Manager (ab 1.0.14) beim Gerät unter **Funktionen → Radio-Seite**: einschalten, Lautsprecher wählen, Sender suchen und
 hinzufügen, speichern. Bis zu zwölf Sender passen darauf.
 
+## Gewicht
+
+Ab Version 0.1.1-b9 mit Kachel Manager 1.0.24. Erkennt das Gerät dich an der Uhr, steht oben ein kleines Schild, zum Beispiel
+„84,2 ↘ 83,6 kg“: dein Gewicht heute und das erwartete in zwei Wochen.
+
+- **Grün:** auf dem Weg zum Zielgewicht. **Orange:** davon weg. **Grau:** bleibt gleich, oder es ist kein Ziel eingetragen.
+- Die Prognose rechnet mit den letzten zwei Wochen und ist nur eine grobe Richtung. Bei zu wenigen Messungen steht nur das Gewicht da.
+- Alle im Raum können es lesen. Nachts ist es weg.
+
+**Einrichten:** im Kachel Manager unter **Funktionen → Morgen und Raum → Gewicht** je Person den Sensor für das Gewicht und, wenn du magst,
+für das Ziel wählen. **Ausschalten:** dort oder am Gerät unter **Einstellungen → Automatik → Gewicht zeigen**.
+
 ## Lüften nach dem Duschen
 
 Ist die Luft deutlich feuchter als sonst, erscheint „Das Bad ist feucht“:
@@ -126,6 +138,7 @@ Ist die Luft deutlich feuchter als sonst, erscheint „Das Bad ist feucht“:
 - **Nicht jetzt** schließt die Karte, bis es das nächste Mal feucht wird.
 - **Von selbst lüften:** Auf Wunsch startet die Lüftung ohne Tippen, nur nicht in den Nachtstunden. Der Schalter steht am Gerät unter
   **Einstellungen → Automatik** (ab Version 0.1.1-b2) und im Kachel Manager.
+  Ist es fünf Minuten nach einem Lauf noch feucht, startet sie erneut, höchstens dreimal (ab Kachel Manager 1.0.23).
 
 Was normal ist, lernt der Kachel Manager selbst aus dem letzten Tag. In der ersten halben Stunde nach dem Einschalten kommt deshalb noch nichts.
 
